@@ -1,0 +1,6 @@
+table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+th, td { border: 1px solid #9aa5b5; padding: 7px 9px; text-align: left; }
+th { background: #dbe4f3; color: #1f3a6e; }
+tr:nth-child(even) td { background: #f5f7fa; }
+td button { margin: 0; padding: 3px 9px; }
+@media (max-width: 600px) { table { font-size: 14px; } }

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Личный кабинет — Щелковский колледж</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/tables.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+<div id="header"><h1>Щелковский колледж</h1></div>
+<div id="menu"></div>
+<div id="content">
+<h2>Личный кабинет</h2>
+<div id="cabinet"></div>
+</div>
+<div id="footer">© 2026 Щелковский колледж. Учебный проект.</div>
+<script src="js/api.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/cabinet.js"></script>
+<script>buildMenu().then(showCabinet);</script>
+</body>
+</html>

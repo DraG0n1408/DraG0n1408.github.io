@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Администрирование — Щелковский колледж</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/tables.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="header"><h1>Щелковский колледж</h1></div>
+<div id="menu"></div>
+<div id="content">
+<h2>Администрирование</h2>
+<div id="users"></div>
+</div>
+<div id="footer">© 2026 Щелковский колледж. Учебный проект.</div>
+<script src="js/api.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/admin.js"></script>
+<script>buildMenu().then(showUsers);</script>
+</body>
+</html>

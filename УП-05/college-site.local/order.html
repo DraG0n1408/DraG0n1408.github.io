@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказ справки — Щелковский колледж</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+<div id="header"><h1>Щелковский колледж</h1></div>
+<div id="menu"></div>
+<div id="content">
+<h2>Заказ справки</h2>
+<div id="noaccess" style="display:none"><p>Заказать справку могут только авторизованные студенты. <a href="login.html">Войти</a> или <a href="register.html">зарегистрироваться</a>.</p></div>
+<div id="orderform" class="box">
+<label>Вид справки:</label>
+<select id="type"><option value="1">Справка об обучении</option><option value="2">Справка-вызов</option><option value="3">Справка для военкомата</option></select>
+<label>Количество экземпляров:</label><input type="number" id="count" value="1" min="1" max="10">
+<label>Цель получения:</label><input id="purpose">
+<label>Способ получения:</label>
+<select id="method"><option>В учебной части</option><option>В электронном виде</option></select>
+<br><button onclick="sendOrder()">Отправить заявку</button>
+<div id="msg"></div>
+</div>
+</div>
+<div id="footer">© 2026 Щелковский колледж. Учебный проект.</div>
+<script src="js/api.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/order.js"></script>
+<script>buildMenu().then(initOrderPage);</script>
+</body>
+</html>

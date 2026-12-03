@@ -1,0 +1,30 @@
+body { font-family: Arial, sans-serif; font-size: 16px; margin: 0; background: #f3ede4; color: #2b2b2b; }
+a { color: #7a3e1d; }
+#header { background: #5b3a29; color: #fff; padding: 18px 30px; border-bottom: 4px solid #d4a24c; }
+#header h1 { margin: 0; font-size: 26px; }
+#menu { background: #fff; padding: 10px 30px; border-bottom: 1px solid #c9b9a3; }
+#menu a { margin-right: 22px; font-weight: bold; text-decoration: none; }
+#menu a:hover { text-decoration: underline; }
+#content { background: #fff; width: 1000px; max-width: 95%; margin: 20px auto; padding: 20px 30px 25px; border: 1px solid #c9b9a3; border-radius: 4px; }
+#footer { text-align: center; font-size: 13px; padding: 15px; color: #666; }
+h2 { color: #5b3a29; border-bottom: 2px solid #e4d6c2; padding-bottom: 5px; margin-top: 25px; }
+h2:first-child { margin-top: 0; }
+label { display: block; margin-top: 12px; font-weight: bold; font-size: 15px; }
+input, select { width: 300px; max-width: 100%; box-sizing: border-box; padding: 6px; font-size: 15px; border: 1px solid #8f8070; border-radius: 3px; margin-top: 3px; }
+button { margin-top: 12px; padding: 7px 18px; font-size: 15px; cursor: pointer; background: #5b3a29; color: #fff; border: 1px solid #3d2519; border-radius: 3px; }
+button:hover { background: #7a5038; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #a89a88; padding: 7px 9px; text-align: left; vertical-align: middle; }
+th { background: #eadfce; color: #5b3a29; }
+tr:nth-child(even) td { background: #faf6f0; }
+td button { margin: 0; padding: 3px 9px; }
+.box { border: 1px solid #c9b9a3; background: #faf6f0; border-radius: 4px; padding: 5px 15px 15px; margin-bottom: 15px; }
+.filters input, .filters select { width: 200px; }
+.stat { display: inline-block; border: 1px solid #c9b9a3; background: #faf6f0; border-radius: 4px; padding: 10px 18px; margin: 0 10px 10px 0; text-align: center; }
+.stat b { display: block; font-size: 26px; color: #5b3a29; }
+.bar { background: #ddd; height: 12px; width: 140px; border: 1px solid #999; }
+.bigbar { width: 100%; max-width: 500px; height: 18px; }
+.fill { background: #4b7a3f; height: 100%; }
+.error { color: #b00020; margin-top: 10px; }
+.ok { color: #1b7a2b; margin-top: 10px; }
+@media (max-width: 700px) { #content { padding: 12px; } #menu a { display: block; margin: 6px 0; } table { font-size: 13px; } }

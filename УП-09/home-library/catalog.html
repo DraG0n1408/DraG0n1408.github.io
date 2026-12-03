@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог книг — Каталог домашней библиотеки</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="header"><h1>Каталог домашней библиотеки</h1></div>
+<div id="menu"><a href="index.html">Главная</a><a href="catalog.html">Каталог книг</a><a href="book.html">Добавить книгу</a></div>
+<div id="content">
+<h2>Каталог книг</h2>
+<div class="box filters">
+<label>Поиск по названию или автору:</label>
+<input id="search" oninput="showBooks()" placeholder="Например: Булгаков">
+<label>Статус:</label><select id="fStatus" onchange="showBooks()"></select>
+<label>Жанр:</label><select id="fGenre" onchange="showBooks()"></select>
+<label>Сортировка:</label>
+<select id="sort" onchange="showBooks()">
+<option value="new">Сначала новые</option>
+<option value="title">По названию</option>
+<option value="author">По автору</option>
+<option value="rating">По оценке</option>
+</select>
+</div>
+<p id="count"></p>
+<div id="books"></div>
+<p><a href="book.html"><button>Добавить книгу</button></a></p>
+</div>
+<div id="footer">© 2026 Каталог домашней библиотеки. Учебная практика УП.09.</div>
+<script src="js/storage.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/render.js"></script>
+<script>fillSelect('fStatus', STATUSES, 'Все статусы'); fillSelect('fGenre', GENRES, 'Все жанры'); showBooks();</script>
+</body>
+</html>

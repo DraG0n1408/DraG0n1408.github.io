@@ -1,0 +1,6 @@
+label { display: block; margin-top: 12px; font-weight: bold; font-size: 15px; }
+input, select, textarea { width: 300px; max-width: 100%; box-sizing: border-box; padding: 6px; font-size: 15px; border: 1px solid #8b96a8; border-radius: 3px; margin-top: 3px; }
+button { margin-top: 14px; padding: 7px 18px; font-size: 15px; cursor: pointer; background: #1f3a6e; color: #fff; border: 1px solid #14274d; border-radius: 3px; }
+button:hover { background: #2c4f94; }
+.error { color: #b00020; margin-top: 10px; }
+.ok { color: #1b7a2b; margin-top: 10px; }

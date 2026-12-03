@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вход — Щелковский колледж</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<div id="header"><h1>Щелковский колледж</h1></div>
+<div id="menu"></div>
+<div id="content">
+<h2>Авторизация</h2>
+<div class="box">
+<label>Логин:</label><input id="login">
+<label>Пароль:</label><input type="password" id="pass">
+<br><button onclick="loginUser()">Войти</button>
+<div id="msg" class="error"></div>
+</div>
+<p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+</div>
+<div id="footer">© 2026 Щелковский колледж. Учебный проект.</div>
+<script src="js/api.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/login.js"></script>
+<script>buildMenu();</script>
+</body>
+</html>
